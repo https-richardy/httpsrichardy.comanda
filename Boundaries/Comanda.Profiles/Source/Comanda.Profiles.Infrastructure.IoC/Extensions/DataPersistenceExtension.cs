@@ -13,6 +13,7 @@ public static class DataPersistenceExtension
             return database;
         });
 
+        services.AddHostedService<MongoIndexInitializer>();
         services.AddTransient<IActivityCollection, ActivityCollection>();
         services.AddTransient<ICustomerCollection, CustomerCollection>();
         services.AddTransient<IOwnerCollection, OwnerCollection>();

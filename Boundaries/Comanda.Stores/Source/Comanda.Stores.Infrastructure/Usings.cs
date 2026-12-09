@@ -15,3 +15,4 @@ global using Comanda.Stores.Domain.Concepts;
 global using MongoDB.Driver;
 global using MongoDB.Bson;
 global using MongoDB.Bson.Serialization;
+global using Microsoft.Extensions.Hosting;
