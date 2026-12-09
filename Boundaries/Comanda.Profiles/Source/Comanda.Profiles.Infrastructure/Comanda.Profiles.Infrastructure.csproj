@@ -8,6 +8,7 @@
 
   <ItemGroup>
     <PackageReference Include="HttpsRichardy.Internal.Infrastructure" Version="1.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="9.0.9" />
   </ItemGroup>
 
   <ItemGroup>

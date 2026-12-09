@@ -19,3 +19,4 @@ global using Comanda.Internal.Contracts.Clients.Interfaces;
 global using MongoDB.Driver;
 global using MongoDB.Bson;
 global using MongoDB.Bson.Serialization;
+global using Microsoft.Extensions.Hosting;

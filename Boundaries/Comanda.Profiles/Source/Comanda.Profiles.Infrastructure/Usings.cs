@@ -11,3 +11,4 @@ global using Comanda.Profiles.Infrastructure.Pipelines;
 global using MongoDB.Driver;
 global using MongoDB.Bson;
 global using MongoDB.Bson.Serialization;
+global using Microsoft.Extensions.Hosting;

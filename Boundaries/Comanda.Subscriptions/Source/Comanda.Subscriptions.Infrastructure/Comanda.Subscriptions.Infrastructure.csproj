@@ -9,6 +9,7 @@
   <ItemGroup>
     <PackageReference Include="Stripe.net" Version="50.3.0" />
     <PackageReference Include="HttpsRichardy.Internal.Infrastructure" Version="1.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.2" />
   </ItemGroup>
 
   <ItemGroup>
